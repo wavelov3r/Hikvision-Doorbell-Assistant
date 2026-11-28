@@ -2,7 +2,6 @@
 
 A native Home Assistant integration that turns a compatible Hikvision door station into an Assist satellite. It has been tested with the DS-KD8003.
 
-> **Status:** Experimental. It is separate from Hikvision Access Control and does not configure cards or automations automatically.
 
 ## Installation
 
