@@ -1,0 +1,11 @@
+{
+  "domain": "hikvision_doorbell_assistant",
+  "name": "Hikvision Doorbell Assistant",
+  "version": "0.20",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["assist_pipeline", "assist_satellite", "ffmpeg"],
+  "documentation": "https://github.com/CHANGE_ME/hikvision_doorbell_assistant",
+  "iot_class": "local_push",
+  "requirements": ["httpx>=0.27"]
+}

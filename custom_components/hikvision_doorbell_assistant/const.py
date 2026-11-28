@@ -1,0 +1,12 @@
+"""Constants for Hikvision Doorbell Assistant."""
+
+DOMAIN = "hikvision_doorbell_assistant"
+CONF_PIPELINE = "pipeline"
+CONF_CHANNEL = "channel"
+CONF_CODEC = "codec"
+CONF_HTTPS = "https"
+CONF_GREETING = "greeting"
+CONF_GREETING_ENABLED = "greeting_enabled"
+CONF_WAKE_SOUND = "wake_sound"
+CONF_APPLY_START_CONVERSATION = "apply_start_conversation"
+DEFAULT_GREETING = "Ti ascolto."

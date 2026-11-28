@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hikvision Doorbell Assistant",
+        "description": "Choose the Assist pipeline explicitly; speech is sent to its configured providers.",
+        "data": {
+          "host": "Host",
+          "port": "HTTP port",
+          "username": "Username",
+          "password": "Password",
+          "https": "Use HTTPS",
+          "pipeline": "Assist pipeline",
+          "greeting": "Greeting before listening"
+        }
+      },
+      "reconfigure": {
+        "title": "Configure the assistant",
+        "description": "Choose the pipeline explicitly; speech is sent to its configured providers.",
+        "data": {
+          "pipeline": "Assist pipeline",
+          "greeting": "Greeting before listening"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not read the audio channels.",
+      "invalid_auth": "Authentication failed.",
+      "unsupported_audio": "No G.711 two-way audio channel was found.",
+      "invalid_pipeline": "The selected pipeline is no longer available."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "entity": {
+    "number": {
+      "tts_media_volume": { "name": "TTS/Media Volume" },
+      "call_volume": { "name": "Call volume" },
+      "microphone_volume": { "name": "Microphone volume" }
+    },
+    "text": {
+      "greeting": {
+        "name": "Greeting before listening"
+      }
+    },
+    "switch": {
+      "greeting_enabled": {
+        "name": "Speak greeting"
+      },
+      "wake_sound": {
+        "name": "Play start sound"
+      },
+      "apply_start_conversation": {
+        "name": "Apply greeting controls to start conversation"
+      }
+    },
+    "select": {
+      "pipeline": {
+        "name": "Assist pipeline"
+      }
+    },
+    "button": {
+      "start": {
+        "name": "Start Assist"
+      }
+    }
+  }
+}
