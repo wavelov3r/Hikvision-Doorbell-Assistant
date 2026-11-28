@@ -1,4 +1,4 @@
-﻿# Hikvision Doorbell Assistant
+<img src="custom_components/hikvision_doorbell_assistant/brand/icon.png" width="80" height="80" style="vertical-align:middle;"> ﻿# Hikvision Doorbell Assistant
 
 A native Home Assistant integration that turns a compatible Hikvision door station into an Assist satellite. It has been tested with the DS-KD8003.
 
