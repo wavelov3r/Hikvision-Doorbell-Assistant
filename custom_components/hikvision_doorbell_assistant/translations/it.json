@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hikvision Doorbell Assistant",
+        "description": "Scegli esplicitamente la pipeline Assist: la voce viene inviata ai servizi configurati nella pipeline.",
+        "data": {
+          "host": "Host",
+          "port": "Porta HTTP",
+          "username": "Nome utente",
+          "password": "Password",
+          "https": "Usa HTTPS",
+          "pipeline": "Pipeline Assist",
+          "greeting": "Frase iniziale prima dell'ascolto"
+        }
+      },
+      "reconfigure": {
+        "title": "Configura l'assistente",
+        "description": "Scegli esplicitamente la pipeline Assist e i relativi servizi.",
+        "data": {
+          "pipeline": "Pipeline Assist",
+          "greeting": "Frase iniziale prima dell'ascolto"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile leggere i canali audio.",
+      "invalid_auth": "Autenticazione non riuscita.",
+      "unsupported_audio": "Nessun canale audio bidirezionale G.711 trovato.",
+      "invalid_pipeline": "La pipeline selezionata non è più disponibile."
+    },
+    "abort": {
+      "already_configured": "Il dispositivo è già configurato."
+    }
+  },
+  "entity": {
+    "number": {
+      "tts_media_volume": { "name": "TTS/Media Volume" },
+      "call_volume": { "name": "Volume chiamate" },
+      "microphone_volume": { "name": "Volume microfono" }
+    },
+    "text": {
+      "greeting": {
+        "name": "Frase iniziale"
+      }
+    },
+    "switch": {
+      "greeting_enabled": {
+        "name": "Riproduci frase iniziale"
+      },
+      "wake_sound": {
+        "name": "Riproduci suono iniziale"
+      },
+      "apply_start_conversation": {
+        "name": "Applica controlli a start conversation"
+      }
+    },
+    "select": {
+      "pipeline": {
+        "name": "Pipeline Assist"
+      }
+    },
+    "button": {
+      "start": {
+        "name": "Avvia Assist"
+      }
+    }
+  }
+}
